@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #D2BBFF;
+  --color-on-primary: #3F008E;
+  --color-primary-container: #7C3AED;
+  --color-on-primary-container: #EDE0FF;
+  --color-secondary: #C3C0FF;
+  --color-on-secondary: #1D00A5;
+  --color-secondary-container: #3626CE;
+  --color-on-secondary-container: #B3B1FF;
+  --color-tertiary: #4CD7F6;
+  --color-on-tertiary: #003640;
+  --color-tertiary-container: #007184;
+  --color-on-tertiary-container: #B7EFFF;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-error-container: #93000A;
+  --color-on-error-container: #FFDAD6;
+  --color-background: #0F131E;
+  --color-on-background: #DFE2F2;
+  --color-surface: #0F131E;
+  --color-surface-dim: #0F131E;
+  --color-surface-bright: #353946;
+  --color-surface-container-lowest: #0A0E19;
+  --color-surface-container-low: #171B27;
+  --color-surface-container: #1B1F2B;
+  --color-surface-container-high: #262A36;
+  --color-surface-container-highest: #303441;
+  --color-on-surface: #DFE2F2;
+  --color-surface-variant: #4A4455;
+  --color-on-surface-variant: #CCC3D8;
+  --color-outline: #958DA1;
+  --color-outline-variant: #4A4455;
+  --color-inverse-surface: #DFE2F2;
+  --color-inverse-on-surface: #2C303C;
+  --color-inverse-primary: #732EE4;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-label: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: #0F131E;
+    color: #DFE2F2;
+    overflow-x: hidden;
+  }
+}
+
+@keyframes matrixFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-matrix-float {
+  animation: matrixFloat 6s ease-in-out infinite;
+}
+
+.rank-preview-low {
+  filter: blur(5px) contrast(1.18) saturate(0.85);
+}
+
+.rank-preview-mid {
+  filter: blur(1.4px) contrast(1.06);
+}
+
+.rank-preview-high {
+  filter: blur(0px) contrast(1);
+}
+
+.bg-math-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(210, 187, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(76, 215, 246, 0.05) 1px, transparent 1px);
+}

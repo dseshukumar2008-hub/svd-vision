@@ -1,0 +1,71 @@
+import type { WorkflowStage } from '../types/svd';
+
+export const WORKFLOW_STAGES: WorkflowStage[] = [
+  {
+    id: 'upload-image',
+    stepNumber: 1,
+    title: 'Upload Image',
+    shortLabel: 'Upload',
+    description: 'Load any raster image directly in your browser.',
+  },
+  {
+    id: 'pixel-extraction',
+    stepNumber: 2,
+    title: 'Pixel Extraction',
+    shortLabel: 'Pixels',
+    description: 'Sample RGBA channels from HTML5 Canvas.',
+  },
+  {
+    id: 'matrix-formation',
+    stepNumber: 3,
+    title: 'Matrix Formation',
+    shortLabel: 'Matrix A',
+    description: 'Construct m × n intensity matrices.',
+    mathNotation: 'A ∈ ℝᵐˣⁿ',
+  },
+  {
+    id: 'svd-decomposition',
+    stepNumber: 4,
+    title: 'SVD Decomposition',
+    shortLabel: 'SVD',
+    description: 'Factorize into orthogonal & singular matrices.',
+    mathNotation: 'A = UΣVᵀ',
+  },
+  {
+    id: 'rank-selection',
+    stepNumber: 5,
+    title: 'Rank Selection',
+    shortLabel: 'Rank k',
+    description: 'Choose target rank k ≤ min(m, n).',
+    mathNotation: '1 ≤ k ≤ r',
+  },
+  {
+    id: 'low-rank-approximation',
+    stepNumber: 6,
+    title: 'Low-Rank Approximation',
+    shortLabel: 'Approx Aₖ',
+    description: 'Truncate to top k singular triplets.',
+    mathNotation: 'Aₖ = UₖΣₖVₖᵀ',
+  },
+  {
+    id: 'image-reconstruction',
+    stepNumber: 7,
+    title: 'Image Reconstruction',
+    shortLabel: 'Reconstruct',
+    description: 'Map approximated values back to pixels.',
+  },
+  {
+    id: 'mathematical-analysis',
+    stepNumber: 8,
+    title: 'Mathematical Analysis',
+    shortLabel: 'Analysis',
+    description: 'Compute PSNR, MSE, and compression ratio.',
+  },
+  {
+    id: 'final-result',
+    stepNumber: 9,
+    title: 'Final Result',
+    shortLabel: 'Result',
+    description: 'Compare, inspect, and save to IndexedDB.',
+  },
+];
